@@ -1,0 +1,101 @@
+loan_id,no_of_dependents,education,self_employed,income_annum,loan_amount,loan_term,cibil_score,loan_status
+1704,5, Graduate, No,5400000,19700000,20,423,Approved
+1174,2, Graduate, No,5900000,14000000,8,599, Approved
+309,3, Graduate, No,9600000,19900000,14,452, Rejected
+1323,2, Graduate, No,6200000,23400000,8,605, Approved
+3272,3, Not Graduate, Yes,5800000,14100000,12,738, Approved
+3540,4, Graduate, Yes,4700000,12500000,8,678, Approved
+1523,4, Graduate, No,3400000,13500000,12,705, Approved
+3400,5, Not Graduate, Yes,5100000,13700000,14,527, Rejected
+1403,3, Graduate, Yes,3300000,8500000,12,586, Approved
+1830,1, Not Graduate, Yes,3000000,6000000,16,518, Rejected
+297,5, Not Graduate, Yes,8600000,28900000,8,516, Rejected
+2701,5, Not Graduate, Yes,2900000,6300000,6,719, Approved
+472,4, Graduate, No,3700000,11400000,12,728, Approved
+3056,3, Not Graduate, Yes,300000,500000,6,386, Rejected
+1124,0, Not Graduate, No,9100000,18300000,14,458, Rejected
+2358,2, Graduate, No,5200000,15400000,8,658, Approved
+4243,5, Not Graduate, Yes,8200000,27100000,4,643, Approved
+3840,2, Not Graduate, Yes,5100000,16800000,2,504, Approved
+1131,1, Not Graduate, No,300000,1200000,4,342, Approved
+3643,2, Not Graduate, No,7600000,19300000,12,463, Rejected
+863,2, Not Graduate, No,4800000,10600000,8,588, Approved
+1339,0, Graduate, No,1400000,3200000,14,384, Rejected
+3652,4, Not Graduate, No,800000,2800000,12,453, Rejected
+291,5, Not Graduate, Yes,4300000,9300000,10,450, Rejected
+3182,4, Not Graduate, Yes,8000000,31500000,16,763, Approved
+3877,1, Not Graduate, No,1600000,5100000,18,729, Approved
+2412,5, Not Graduate, No,3000000,8900000,20,886, Approved
+458,5, Graduate, Yes,8400000,17500000,12,620, Approved
+556,5, Not Graduate, Yes,6200000,22200000,20,819, Approved
+2906,5, Graduate, No,1100000,2800000,14,473, Rejected
+1190,4, Graduate, No,9600000,27500000,20,679, Approved
+1117,4, Not Graduate, No,3800000,14900000,20,428, Rejected
+3403,3, Not Graduate, Yes,9200000,28900000,8,538, Rejected
+818,0, Not Graduate, No,5200000,18400000,14,600, Approved
+2108,4, Not Graduate, Yes,6400000,18400000,16,320, Rejected
+97,2, Graduate, Yes,6600000,15000000,18,470, Rejected
+2918,2, Graduate, No,1700000,5700000,10,602, Approved
+4064,0, Graduate, Yes,1000000,2800000,12,616, Approved
+4001,0, Graduate, No,7500000,25100000,14,877, Approved
+4120,4, Not Graduate, No,6400000,19700000,20,400, Rejected
+121,5, Graduate, No,900000,2300000,16,545, Rejected
+2958,1, Graduate, No,7200000,22800000,2,551, Approved
+2089,0, Not Graduate, Yes,1400000,3700000,4,841, Approved
+1271,1, Not Graduate, Yes,3500000,11600000,10,898, Approved
+3625,1, Not Graduate, Yes,800000,2600000,2,439, Approved
+2410,0, Graduate, No,7700000,24800000,10,642, Approved
+1052,0, Graduate, No,1900000,6800000,4,782, Approved
+167,4, Not Graduate, No,5800000,12800000,2,656, Approved
+1703,5, Graduate, No,6100000,17800000,6,849, Approved
+2531,0, Not Graduate, Yes,2400000,9100000,8,368, Rejected
+3490,5, Graduate, Yes,9000000,31400000,2,677, Approved
+3491,1, Graduate, No,4700000,15700000,4,468, Approved
+3470,3, Graduate, Yes,4800000,11500000,12,535, Rejected
+3552,3, Not Graduate, Yes,7600000,26400000,14,867, Approved
+1294,1, Graduate, Yes,3300000,10600000,14,742, Approved
+2255,2, Graduate, No,4000000,9200000,16,784, Approved
+3909,1, Not Graduate, No,6000000,20000000,12,637, Approved
+1065,0, Not Graduate, Yes,5600000,19100000,14,875, Approved
+316,4, Graduate, No,4400000,14600000,4,499, Approved
+2023,2, Not Graduate, No,9000000,31000000,14,670, Approved
+2093,2, Not Graduate, No,1500000,3800000,4,776, Approved
+3723,3, Graduate, No,7000000,21700000,14,781, Approved
+979,2, Not Graduate, No,2400000,8800000,18,421, Rejected
+411,5, Graduate, No,7100000,18900000,12,360, Rejected
+2285,3, Not Graduate, No,9100000,19700000,20,437, Rejected
+1129,1, Graduate, Yes,5800000,16700000,12,721, Approved
+590,1, Graduate, No,9300000,28600000,14,656, Approved
+2165,1, Not Graduate, Yes,4600000,10100000,4,618, Approved
+2078,1, Not Graduate, Yes,200000,500000,2,579, Approved
+2822,4, Graduate, No,7600000,25100000,4,671, Approved
+830,2, Graduate, No,8800000,17700000,14,706, Approved
+2458,1, Graduate, Yes,2100000,4300000,20,896, Approved
+577,2, Not Graduate, No,1900000,7500000,2,889, Approved
+4235,3, Not Graduate, Yes,1500000,5100000,14,837, Approved
+2576,2, Graduate, No,3600000,12100000,14,408, Rejected
+4203,2, Graduate, Yes,7700000,19700000,14,885, Approved
+110,2, Graduate, No,3300000,6800000,14,317, Rejected
+2874,4, Graduate, Yes,6800000,22100000,4,446, Approved
+491,3, Not Graduate, No,2900000,8500000,14,834, Approved
+3254,4, Graduate, Yes,300000,900000,4,797, Approved
+150,5, Graduate, No,2000000,6200000,18,402, Rejected
+2016,5, Not Graduate, Yes,3300000,7800000,8,310, Rejected
+1860,0, Graduate, Yes,2400000,5900000,14,319, Rejected
+439,5, Not Graduate, No,6500000,18500000,4,891, Approved
+3319,5, Graduate, Yes,9000000,20400000,6,451, Rejected
+4077,2, Graduate, No,1500000,4900000,16,387, Rejected
+1481,5, Graduate, Yes,700000,1800000,14,571, Approved
+4014,0, Graduate, No,2500000,8900000,2,662, Approved
+3013,5, Graduate, No,7500000,22800000,16,347, Rejected
+3782,1, Graduate, No,600000,1200000,14,443, Rejected
+889,4, Not Graduate, Yes,9200000,26500000,6,662, Approved
+1724,1, Graduate, Yes,5500000,19700000,10,312, Rejected
+3160,3, Graduate, No,8400000,31100000,18,599, Approved
+3200,0, Graduate, No,3100000,11100000,8,504, Rejected
+271,5, Not Graduate, No,5200000,12200000,20,513, Rejected
+545,0, Not Graduate, No,5300000,10900000,18,707, Approved
+1535,1, Not Graduate, No,2600000,7900000,12,306, Rejected
+2717,0, Not Graduate, Yes,7100000,18600000,20,770, Approved
+1511,5, Not Graduate, No,3200000,10100000,6,828, Approved
+1785,3, Not Graduate, No,7900000,28000000,4,394, Approved
